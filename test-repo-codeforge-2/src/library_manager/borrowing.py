@@ -17,4 +17,4 @@ def can_borrow(active_loans: int, loan_limit: int) -> bool:
         raise ValueError("loan_limit cannot be negative")
 
     # Eligibility is based on the member's current active-loan count.
-    return active_loans <= loan_limit
+    return active_loans < loan_limit
